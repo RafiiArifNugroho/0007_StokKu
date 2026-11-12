@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">StokKu</string>
+
+    <!-- Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_barang">Barang</string>
+    <string name="nav_kategori">Kategori</string>
+    <string name="nav_supplier">Supplier</string>
+    <string name="nav_stok_masuk">Stok Masuk</string>
+    <string name="nav_stok_keluar">Stok Keluar</string>
+    <string name="nav_laporan">Laporan</string>
+    <string name="nav_profil">Profil</string>
+    <string name="nav_users">Pengguna</string>
+
+    <!-- Beranda -->
+    <string name="beranda_title">Beranda StokKu</string>
+    <string name="summary_stock">Ringkasan Stok</string>
+    <string name="total_items">Total Barang</string>
+    <string name="total_categories">Kategori</string>
+    <string name="total_suppliers">Supplier</string>
+    <string name="critical_stock">Status Stok Kritis</string>
+    <string name="no_critical_stock">Tidak ada barang dengan stok kritis.</string>
+    <string name="loading_dashboard">Memuat data dashboard...</string>
+
+    <!-- Barang -->
+    <string name="barang_title">Daftar Barang</string>
+    <string name="add_barang">Tambah Barang</string>
+    <string name="search_barang">Cari nama/kode barang...</string>
+    <string name="empty_barang">Tidak ada barang ditemukan</string>
+    <string name="code_label">Kode: %1$s | Kategori: %2$s</string>
+    <string name="stock_label">Stok: %1$s %2$s (Min: %3$s)</string>
+    <string name="selling_price_label">Harga Jual: %1$s</string>
+
+    <!-- Kategori -->
+    <string name="kategori_title">Daftar Kategori</string>
+    <string name="add_kategori">Tambah Kategori</string>
+    <string name="search_kategori">Cari nama kategori...</string>
+    <string name="empty_kategori">Tidak ada kategori ditemukan</string>
+    <string name="name_label">Nama</string>
+    <string name="desc_label">Deskripsi</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Ubah</string>
+
+    <!-- Supplier -->
+    <string name="supplier_title">Daftar Supplier</string>
+    <string name="add_supplier">Tambah Supplier</string>
+    <string name="search_supplier">Cari nama/telepon supplier...</string>
+    <string name="empty_supplier">Tidak ada supplier ditemukan</string>
+    <string name="phone_label">No. Telepon</string>
+    <string name="address_label">Alamat</string>
+    <string name="email_label">Email</string>
+
+    <!-- Stok Masuk -->
+    <string name="stok_masuk_title">Stok Masuk</string>
+    <string name="add_stok_masuk">Tambah Stok Masuk</string>
+    <string name="empty_stok_masuk">Tidak ada data stok masuk</string>
+    <string name="date_label">Tanggal</string>
+    <string name="note_label">Catatan</string>
+    <string name="quantity_label">Jumlah</string>
+    <string name="item_label">Barang</string>
+
+    <!-- Stok Keluar -->
+    <string name="stok_keluar_title">Stok Keluar</string>
+    <string name="add_stok_keluar">Tambah Stok Keluar</string>
+    <string name="empty_stok_keluar">Tidak ada data stok keluar</string>
+    <string name="purpose_label">Keperluan</string>
+    <string name="purpose_penjualan">Penjualan</string>
+    <string name="purpose_pemakaian">Pemakaian</string>
+    <string name="purpose_rusak">Rusak/Kedaluwarsa</string>
+    <string name="purpose_lainnya">Lainnya</string>
+
+    <!-- Laporan -->
+    <string name="laporan_title">Laporan StokKu</string>
+    <string name="filter_stock">Stok</string>
+    <string name="filter_stock_in">Masuk</string>
+    <string name="filter_stock_out">Keluar</string>
+    <string name="filter_valuation">Valuasi</string>
+    <string name="export_csv">Ekspor ke CSV</string>
+    <string name="empty_laporan">Tidak ada data laporan</string>
+    <string name="total_value">Total Nilai: %1$s</string>
+    <string name="report_exported">Laporan berhasil diekspor ke CSV</string>
+
+    <!-- Profil -->
+    <string name="profil_title">Profil Pengguna</string>
+    <string name="role_label">Peran</string>
+    <string name="change_password">Ubah Password</string>
+    <string name="logout">Keluar</string>
+    <string name="old_password">Password Lama</string>
+    <string name="new_password">Password Baru</string>
+
+    <!-- User Management -->
+    <string name="users_title">Manajemen Pengguna</string>
+    <string name="add_user">Tambah Pengguna</string>
+    <string name="empty_users">Tidak ada pengguna</string>
+    <string name="role_input_label">Role (admin/staf)</string>
+
+    <!-- Auth -->
+    <string name="login_title">Masuk StokKu</string>
+    <string name="register_title">Daftar StokKu</string>
+    <string name="login_button">Masuk</string>
+    <string name="register_button">Daftar</string>
+    <string name="no_account">Belum punya akun? Daftar</string>
+    <string name="have_account">Sudah punya akun? Masuk</string>
+</resources>
